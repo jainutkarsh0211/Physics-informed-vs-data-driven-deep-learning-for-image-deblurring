@@ -1,0 +1,22 @@
+method,assumed_psf,seen_psnr
+Wiener (known PSF),correct,25.3267
+Wiener (known PSF),scale0.5,22.2664
+Wiener (known PSF),scale0.75,23.2488
+Wiener (known PSF),scale1.5,21.1720
+Wiener (known PSF),scale2,18.7847
+Wiener (known PSF),gaussfam,23.0383
+Wiener (known PSF),delta,22.9444
+Model A + DC (known PSF),correct,25.8098
+Model A + DC (known PSF),scale0.5,23.0079
+Model A + DC (known PSF),scale0.75,24.1996
+Model A + DC (known PSF),scale1.5,22.5796
+Model A + DC (known PSF),scale2,20.8508
+Model A + DC (known PSF),gaussfam,23.8001
+Model A + DC (known PSF),delta,23.1314
+Model B + DC (known PSF),correct,25.7942
+Model B + DC (known PSF),scale0.5,22.9980
+Model B + DC (known PSF),scale0.75,24.1821
+Model B + DC (known PSF),scale1.5,22.5652
+Model B + DC (known PSF),scale2,20.8395
+Model B + DC (known PSF),gaussfam,23.7798
+Model B + DC (known PSF),delta,23.1294

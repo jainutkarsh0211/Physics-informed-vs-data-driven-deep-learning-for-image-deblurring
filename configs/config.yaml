@@ -1,0 +1,72 @@
+# Central configuration. Every script reads this file; per-run overrides are
+# defined in experiments/registry.py and saved next to each checkpoint.
+
+data:
+  url: https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/BSR/BSR_bsds500.tgz
+  raw_dir: data/raw/bsds500
+  processed: data/processed/bsds500_gray.npz
+  n_val: 50            # held out of the 300 official train+val images
+  split_seed: 2024
+  n_test: 100          # every second image of the 200 official test images
+
+model:
+  widths: [48, 96, 192]
+  residual: true
+  shuffle: 2                 # pixel-unshuffle factor of the input
+
+train:
+  steps: 5000
+  batch_size: 16
+  patch_size: 128
+  lr: 5.0e-4
+  lr_min: 1.0e-6
+  warmup: 200
+  grad_clip: 1.0
+  amp: true
+  val_every: 500
+  noise_sigma: [0.0, 0.03]   # uniform per sample, intensities in [0, 1]
+
+# PSF pools available for training
+regimes:
+  mixed:
+    - {type: gaussian, sigma: [1.0, 2.0, 3.0]}
+    - {type: motion, length: [9, 15, 21], angle: [0, 45, 90, 135]}
+    - {type: defocus, radius: [2, 4, 6]}
+  gaussian:
+    - {type: gaussian, sigma: [1.0, 2.0, 3.0]}
+  motion:
+    - {type: motion, length: [9, 15, 21], angle: [0, 45, 90, 135]}
+
+eval:
+  crop: 256                    # size of the observation y
+  border: 15                   # pixels excluded from metrics (kernel radius)
+  batch_size: 25
+  base_noise: 0.01
+  # Experiment A
+  gaussian_sigmas: [0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5, 4.0]
+  # Experiment B
+  noise_sigmas: [0.0, 0.005, 0.01, 0.02, 0.03, 0.05, 0.08]
+  poisson_peaks: [2000, 500, 100]
+  noise_psfs:
+    - {type: gaussian, sigma: 2.0}
+    - {type: motion, length: 15.0, angle: 45.0}
+    - {type: defocus, radius: 4.0}
+  # Experiments C and D: groups of PSFs relative to the `mixed` training pool
+  psf_groups:
+    seen:
+      - {type: gaussian, sigma: [1.0, 2.0, 3.0]}
+      - {type: motion, length: [9, 15, 21], angle: [0, 45]}
+      - {type: defocus, radius: [2, 4, 6]}
+    interpolated:
+      - {type: gaussian, sigma: [1.5, 2.5]}
+      - {type: motion, length: [12, 18], angle: [22.5, 112.5]}
+      - {type: defocus, radius: [3, 5]}
+    extrapolated:
+      - {type: gaussian, sigma: [3.5, 4.0]}
+      - {type: motion, length: [27], angle: [0, 22.5]}
+      - {type: defocus, radius: [8]}
+
+classical:
+  K_grid: [1.0e-7, 1.0e-6, 1.0e-5, 3.0e-5, 1.0e-4, 3.0e-4, 1.0e-3, 3.0e-3, 1.0e-2, 3.0e-2, 1.0e-1, 3.0e-1, 1.0]
+  rho_grid: [1.0e-7, 1.0e-6, 1.0e-5, 3.0e-5, 1.0e-4, 3.0e-4, 1.0e-3, 3.0e-3, 1.0e-2, 3.0e-2, 1.0e-1, 3.0e-1, 1.0, 3.0, 10.0, 30.0, 100.0, 1000.0]
+  tv_grid: [1.0e-7, 1.0e-6, 1.0e-5, 3.0e-5, 1.0e-4, 3.0e-4, 1.0e-3, 3.0e-3, 1.0e-2, 3.0e-2, 1.0e-1]

@@ -1,0 +1,152 @@
+{
+ "name": "mixed_f10_lam1_long_s2",
+ "run": {
+  "seed": 2,
+  "regime": "mixed",
+  "fraction": 0.1,
+  "lam_sup": 1.0,
+  "lam_phys": 1.0,
+  "phys_target": "noisy",
+  "mismatch": null,
+  "semi": false,
+  "static_pairs": 0,
+  "steps": 20000
+ },
+ "train": {
+  "steps": 20000,
+  "batch_size": 16,
+  "patch_size": 128,
+  "lr": 0.0005,
+  "lr_min": 1e-06,
+  "warmup": 200,
+  "grad_clip": 1.0,
+  "amp": true,
+  "val_every": 500,
+  "noise_sigma": [
+   0.0,
+   0.03
+  ]
+ },
+ "model": {
+  "widths": [
+   48,
+   96,
+   192
+  ],
+  "residual": true,
+  "shuffle": 2
+ },
+ "psf_pool": [
+  {
+   "type": "gaussian",
+   "sigma": 1.0
+  },
+  {
+   "type": "gaussian",
+   "sigma": 2.0
+  },
+  {
+   "type": "gaussian",
+   "sigma": 3.0
+  },
+  {
+   "type": "motion",
+   "length": 9.0,
+   "angle": 0.0
+  },
+  {
+   "type": "motion",
+   "length": 9.0,
+   "angle": 45.0
+  },
+  {
+   "type": "motion",
+   "length": 9.0,
+   "angle": 90.0
+  },
+  {
+   "type": "motion",
+   "length": 9.0,
+   "angle": 135.0
+  },
+  {
+   "type": "motion",
+   "length": 15.0,
+   "angle": 0.0
+  },
+  {
+   "type": "motion",
+   "length": 15.0,
+   "angle": 45.0
+  },
+  {
+   "type": "motion",
+   "length": 15.0,
+   "angle": 90.0
+  },
+  {
+   "type": "motion",
+   "length": 15.0,
+   "angle": 135.0
+  },
+  {
+   "type": "motion",
+   "length": 21.0,
+   "angle": 0.0
+  },
+  {
+   "type": "motion",
+   "length": 21.0,
+   "angle": 45.0
+  },
+  {
+   "type": "motion",
+   "length": 21.0,
+   "angle": 90.0
+  },
+  {
+   "type": "motion",
+   "length": 21.0,
+   "angle": 135.0
+  },
+  {
+   "type": "defocus",
+   "radius": 2.0
+  },
+  {
+   "type": "defocus",
+   "radius": 4.0
+  },
+  {
+   "type": "defocus",
+   "radius": 6.0
+  }
+ ],
+ "labelled_ids": [
+  "54082",
+  "37073",
+  "246053",
+  "365073",
+  "122048",
+  "140075",
+  "242078",
+  "314016",
+  "183055",
+  "113044",
+  "285036",
+  "58060",
+  "38082",
+  "148089",
+  "55067",
+  "229036",
+  "15004",
+  "167062",
+  "170054",
+  "368078",
+  "310007",
+  "187071",
+  "374067",
+  "198004",
+  "239007"
+ ]
+}

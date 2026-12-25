@@ -1,0 +1,207 @@
+[
+ {
+  "key": "wiener|motion_L15_a45__g0.08",
+  "old_value": 0.3,
+  "old_psnr": 20.583479999999998
+ },
+ {
+  "key": "mixed_f100_lam0_s0+dc|gaussian_s2__g0",
+  "old_value": 0.0001,
+  "old_psnr": 28.148073000000004
+ },
+ {
+  "key": "mixed_f100_lam0_s0+dc|gaussian_s2__g0.08",
+  "old_value": 10.0,
+  "old_psnr": 20.019868999999996
+ },
+ {
+  "key": "mixed_f100_lam0_s0+dc|gaussian_s2__p100",
+  "old_value": 10.0,
+  "old_psnr": 21.513626
+ },
+ {
+  "key": "mixed_f100_lam0.03_s0+dc|gaussian_s2__g0",
+  "old_value": 0.0001,
+  "old_psnr": 28.150319000000003
+ },
+ {
+  "key": "mixed_f100_lam0.03_s0+dc|gaussian_s2__g0.08",
+  "old_value": 10.0,
+  "old_psnr": 20.585588
+ },
+ {
+  "key": "mixed_f100_lam0.03_s0+dc|gaussian_s2__p100",
+  "old_value": 10.0,
+  "old_psnr": 21.73561
+ },
+ {
+  "key": "mixed_f100_lam0_s1+dc|gaussian_s2__g0",
+  "old_value": 0.0001,
+  "old_psnr": 28.136936000000006
+ },
+ {
+  "key": "mixed_f100_lam0_s1+dc|gaussian_s2__g0.08",
+  "old_value": 10.0,
+  "old_psnr": 19.660603000000002
+ },
+ {
+  "key": "mixed_f100_lam0_s1+dc|gaussian_s2__p100",
+  "old_value": 10.0,
+  "old_psnr": 21.361591000000004
+ },
+ {
+  "key": "mixed_f100_lam0.03_s1+dc|gaussian_s2__g0",
+  "old_value": 0.0001,
+  "old_psnr": 28.130625999999996
+ },
+ {
+  "key": "mixed_f100_lam0.03_s1+dc|gaussian_s2__g0.08",
+  "old_value": 10.0,
+  "old_psnr": 20.098716999999997
+ },
+ {
+  "key": "mixed_f100_lam0.03_s1+dc|gaussian_s2__p100",
+  "old_value": 10.0,
+  "old_psnr": 21.445362999999997
+ },
+ {
+  "key": "mixed_f100_lam0_s2+dc|gaussian_s2__g0",
+  "old_value": 0.0001,
+  "old_psnr": 28.125722
+ },
+ {
+  "key": "mixed_f100_lam0_s2+dc|gaussian_s2__g0.08",
+  "old_value": 10.0,
+  "old_psnr": 20.621624
+ },
+ {
+  "key": "mixed_f100_lam0_s2+dc|gaussian_s2__p100",
+  "old_value": 10.0,
+  "old_psnr": 22.001514999999998
+ },
+ {
+  "key": "mixed_f100_lam0.03_s2+dc|gaussian_s2__g0",
+  "old_value": 0.0001,
+  "old_psnr": 28.126648
+ },
+ {
+  "key": "mixed_f100_lam0.03_s2+dc|gaussian_s2__g0.08",
+  "old_value": 10.0,
+  "old_psnr": 20.427806999999998
+ },
+ {
+  "key": "mixed_f100_lam0.03_s2+dc|gaussian_s2__p100",
+  "old_value": 10.0,
+  "old_psnr": 21.908116999999997
+ },
+ {
+  "key": "tv|gaussian_s0.5__g0.01",
+  "old_value": 0.003,
+  "old_psnr": 35.416509999999995
+ },
+ {
+  "key": "tv|motion_L21_a45__g0.01",
+  "old_value": 0.003,
+  "old_psnr": 24.090861
+ },
+ {
+  "key": "tv|motion_L27_a22.5__g0.01",
+  "old_value": 0.003,
+  "old_psnr": 23.482274000000004
+ },
+ {
+  "key": "tv|gaussian_s2__g0",
+  "old_value": 3e-05,
+  "old_psnr": 27.489524000000007
+ },
+ {
+  "key": "tv|gaussian_s2__g0.03",
+  "old_value": 0.003,
+  "old_psnr": 24.678822
+ },
+ {
+  "key": "tv|gaussian_s2__g0.05",
+  "old_value": 0.003,
+  "old_psnr": 23.67040200000001
+ },
+ {
+  "key": "tv|gaussian_s2__g0.08",
+  "old_value": 0.003,
+  "old_psnr": 21.313374
+ },
+ {
+  "key": "tv|gaussian_s2__p500",
+  "old_value": 0.003,
+  "old_psnr": 24.667494
+ },
+ {
+  "key": "tv|gaussian_s2__p100",
+  "old_value": 0.003,
+  "old_psnr": 22.42288
+ },
+ {
+  "key": "tv|motion_L15_a45__g0.02",
+  "old_value": 0.003,
+  "old_psnr": 24.85401999999999
+ },
+ {
+  "key": "tv|motion_L15_a45__g0.03",
+  "old_value": 0.003,
+  "old_psnr": 24.263879000000003
+ },
+ {
+  "key": "tv|motion_L15_a45__g0.05",
+  "old_value": 0.003,
+  "old_psnr": 21.815271
+ },
+ {
+  "key": "tv|motion_L15_a45__g0.08",
+  "old_value": 0.003,
+  "old_psnr": 16.663656
+ },
+ {
+  "key": "tv|motion_L15_a45__p2000",
+  "old_value": 0.003,
+  "old_psnr": 25.045059000000002
+ },
+ {
+  "key": "tv|motion_L15_a45__p500",
+  "old_value": 0.003,
+  "old_psnr": 24.238541000000005
+ },
+ {
+  "key": "tv|motion_L15_a45__p100",
+  "old_value": 0.003,
+  "old_psnr": 18.934903999999996
+ },
+ {
+  "key": "tv|defocus_r4__g0",
+  "old_value": 3e-05,
+  "old_psnr": 30.236103
+ },
+ {
+  "key": "tv|defocus_r4__g0.03",
+  "old_value": 0.003,
+  "old_psnr": 24.420562
+ },
+ {
+  "key": "tv|defocus_r4__g0.05",
+  "old_value": 0.003,
+  "old_psnr": 23.183685
+ },
+ {
+  "key": "tv|defocus_r4__g0.08",
+  "old_value": 0.003,
+  "old_psnr": 18.987312
+ },
+ {
+  "key": "tv|defocus_r4__p500",
+  "old_value": 0.003,
+  "old_psnr": 24.401172000000003
+ },
+ {
+  "key": "tv|defocus_r4__p100",
+  "old_value": 0.003,
+  "old_psnr": 20.889817999999995
+ }
+]

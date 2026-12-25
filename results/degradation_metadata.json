@@ -1,0 +1,2024 @@
+{
+ "val": {
+  "gaussian_s0.5__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 0.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 972121865,
+   "kernel_size": 31,
+   "kernel_sha256": "a3528e6bc99acd2eb288420a0c37c05a3703055eb00563ef9f946893ab5f82eb",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength"
+   ]
+  },
+  "gaussian_s1__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 1.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1055133942,
+   "kernel_size": 31,
+   "kernel_sha256": "d0899f588031f7bbfece3ec1df57d221d8b27efb324c43b1274feb1c830e0afe",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "seen"
+   ]
+  },
+  "gaussian_s1.5__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 1.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 462718407,
+   "kernel_size": 31,
+   "kernel_sha256": "a5b5fc0c454f8240b4c867730323d747f935029b8c45c9c4844be07713d8bcb8",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "interpolated"
+   ]
+  },
+  "gaussian_s2__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 419765107,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "seen",
+    "noise"
+   ]
+  },
+  "gaussian_s2.5__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1424675323,
+   "kernel_size": 31,
+   "kernel_sha256": "e5d2c9bbcdd0fd896e7b329837786e0a603e2ed4d73525a40885e77e37851610",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "interpolated"
+   ]
+  },
+  "gaussian_s3__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 3.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 2021312511,
+   "kernel_size": 31,
+   "kernel_sha256": "f17207dcaaa7c3dab4d46737fa6d395a65a9c72b56d44a88b6f9e2b9da4be870",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "seen"
+   ]
+  },
+  "gaussian_s3.5__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 3.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 2054815663,
+   "kernel_size": 31,
+   "kernel_sha256": "263ebfa567833933af96ed97fdd5fcac03d0025417133e98732a48a3d2de83b4",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "extrapolated"
+   ]
+  },
+  "gaussian_s4__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1308365496,
+   "kernel_size": 31,
+   "kernel_sha256": "96bcd8b14cfa24cf6d6e98c10552d7f602dac8554b91961930ba8b3ae3d1cbb4",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "extrapolated"
+   ]
+  },
+  "motion_L9_a0__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 9.0,
+    "angle": 0.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 404972309,
+   "kernel_size": 31,
+   "kernel_sha256": "36c1d3f7448176a76f2d502078a89318884fcf736085d22852ef2f04efe7dc07",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L9_a45__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 9.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 690933722,
+   "kernel_size": 31,
+   "kernel_sha256": "6865ddf0a22bdbdcdd0b35593df58704d3cb2cd7b4e8b55ebdfdc92aaf6c0ed1",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L15_a0__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 0.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1555614403,
+   "kernel_size": 31,
+   "kernel_sha256": "a7273cf2a2e86ffcfc77a00d37590d784849ded93e1805c92f1b8529f73cb3e7",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L15_a45__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 598093212,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen",
+    "noise"
+   ]
+  },
+  "motion_L21_a0__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 21.0,
+    "angle": 0.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 662251030,
+   "kernel_size": 31,
+   "kernel_sha256": "b3e4530e4c9319c350418f64aa764ddeb3e11d79ee4e99462bf28a8aaa8ab08b",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L21_a45__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 21.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 711911751,
+   "kernel_size": 31,
+   "kernel_sha256": "4a6d28b080bd3a0dd6f2c3954d1d92fd8d1738a98b2cba0bcb8ea247a51d914e",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "defocus_r2__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1829530133,
+   "kernel_size": 31,
+   "kernel_sha256": "de5c1634bc4254546d32e3047d64992e59339ae68d09d8a2f828b8324d7a65b2",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "defocus_r4__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1919431262,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen",
+    "noise"
+   ]
+  },
+  "defocus_r6__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 6.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 223580544,
+   "kernel_size": 31,
+   "kernel_sha256": "9721360489b19e7530004cd5d3c3b199b3f8e2302110fe5e5b171d7e16778913",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L12_a22.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 12.0,
+    "angle": 22.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 897517285,
+   "kernel_size": 31,
+   "kernel_sha256": "6acd1fbad85478f20196c5d55e7bfcb804c80406db797e8e863632396a88887f",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "motion_L12_a112.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 12.0,
+    "angle": 112.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 2044752030,
+   "kernel_size": 31,
+   "kernel_sha256": "612a24851a478b010170c8caca09209fb53fab90364f6853116927721fec6d51",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "motion_L18_a22.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 18.0,
+    "angle": 22.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 182719198,
+   "kernel_size": 31,
+   "kernel_sha256": "4db0fc60df88e44e0020a53f2b90762e7c39d02cb51697cabf8a1268ef0bc38a",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "motion_L18_a112.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 18.0,
+    "angle": 112.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 406795146,
+   "kernel_size": 31,
+   "kernel_sha256": "883d0d8a392ef2688c60bfb2dacb50ec399e7c2a56f767f88557025ef3187e2d",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "defocus_r3__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 3.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1557214046,
+   "kernel_size": 31,
+   "kernel_sha256": "b54c46fdbc628dde25cbb2cd9fe800d375525163c4c7c9c9158a80bf01225c45",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "defocus_r5__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 5.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 378858708,
+   "kernel_size": 31,
+   "kernel_sha256": "f3b34f3f5f9fa271b256cb1979c8820986157f5b6e4e53770df91473868fefbb",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "motion_L27_a0__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 27.0,
+    "angle": 0.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 643594586,
+   "kernel_size": 31,
+   "kernel_sha256": "9bcbb9d95037ed85bf24499066549a10455ac932f2f968e841ac20b22915db28",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "extrapolated"
+   ]
+  },
+  "motion_L27_a22.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 27.0,
+    "angle": 22.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 370241480,
+   "kernel_size": 31,
+   "kernel_sha256": "667f63d1dc690a51b7d2b03d992a204ff73dd721d170094321db63d70f115307",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "extrapolated"
+   ]
+  },
+  "defocus_r8__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 8.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1795224056,
+   "kernel_size": 31,
+   "kernel_sha256": "bf63bc47e3f65a1bd937b57219be207ea868ff8a6f9db8434d4e7e788ec8b620",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "extrapolated"
+   ]
+  },
+  "gaussian_s2__g0": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.0
+   },
+   "noise_seed": 382992459,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.005": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.005
+   },
+   "noise_seed": 787889914,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.02": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.02
+   },
+   "noise_seed": 856509979,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.03": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.03
+   },
+   "noise_seed": 1391344984,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.05": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.05
+   },
+   "noise_seed": 445521144,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.08": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.08
+   },
+   "noise_seed": 1758393239,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__p2000": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 2000.0
+   },
+   "noise_seed": 811781679,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "gaussian_s2__p500": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 500.0
+   },
+   "noise_seed": 991887396,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "gaussian_s2__p100": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 100.0
+   },
+   "noise_seed": 1316704381,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "motion_L15_a45__g0": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.0
+   },
+   "noise_seed": 1435488787,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.005": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.005
+   },
+   "noise_seed": 845506062,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.02": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.02
+   },
+   "noise_seed": 623964756,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.03": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.03
+   },
+   "noise_seed": 633361174,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.05": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.05
+   },
+   "noise_seed": 425248810,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.08": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.08
+   },
+   "noise_seed": 994890557,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__p2000": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 2000.0
+   },
+   "noise_seed": 788298653,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "motion_L15_a45__p500": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 500.0
+   },
+   "noise_seed": 2036048224,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "motion_L15_a45__p100": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 100.0
+   },
+   "noise_seed": 2079294425,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "defocus_r4__g0": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.0
+   },
+   "noise_seed": 931605674,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.005": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.005
+   },
+   "noise_seed": 1142496846,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.02": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.02
+   },
+   "noise_seed": 2070522552,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.03": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.03
+   },
+   "noise_seed": 541465601,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.05": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.05
+   },
+   "noise_seed": 184140191,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.08": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.08
+   },
+   "noise_seed": 298977291,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__p2000": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 2000.0
+   },
+   "noise_seed": 324985695,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "defocus_r4__p500": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 500.0
+   },
+   "noise_seed": 530368026,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "defocus_r4__p100": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 100.0
+   },
+   "noise_seed": 84500637,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "_image_ids": [
+   "144067",
+   "65010",
+   "253036",
+   "100098",
+   "163062",
+   "138078",
+   "299091",
+   "43070",
+   "231015",
+   "196015",
+   "209070",
+   "78004",
+   "208001",
+   "187083",
+   "130026",
+   "100075",
+   "216066",
+   "134035",
+   "172032",
+   "271008",
+   "188005",
+   "24077",
+   "159091",
+   "65019",
+   "67079",
+   "170057",
+   "166081",
+   "183087",
+   "28075",
+   "8143",
+   "286092",
+   "126039",
+   "247085",
+   "104022",
+   "66053",
+   "197017",
+   "66039",
+   "292066",
+   "35091",
+   "101087",
+   "249061",
+   "227040",
+   "176039",
+   "376043",
+   "22090",
+   "14037",
+   "388016",
+   "274007",
+   "103070",
+   "147091"
+  ]
+ },
+ "test": {
+  "gaussian_s0.5__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 0.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1440222089,
+   "kernel_size": 31,
+   "kernel_sha256": "a3528e6bc99acd2eb288420a0c37c05a3703055eb00563ef9f946893ab5f82eb",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength"
+   ]
+  },
+  "gaussian_s1__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 1.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 869955328,
+   "kernel_size": 31,
+   "kernel_sha256": "d0899f588031f7bbfece3ec1df57d221d8b27efb324c43b1274feb1c830e0afe",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "seen"
+   ]
+  },
+  "gaussian_s1.5__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 1.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 2099951792,
+   "kernel_size": 31,
+   "kernel_sha256": "a5b5fc0c454f8240b4c867730323d747f935029b8c45c9c4844be07713d8bcb8",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "interpolated"
+   ]
+  },
+  "gaussian_s2__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 777632027,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "seen",
+    "noise"
+   ]
+  },
+  "gaussian_s2.5__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 481353607,
+   "kernel_size": 31,
+   "kernel_sha256": "e5d2c9bbcdd0fd896e7b329837786e0a603e2ed4d73525a40885e77e37851610",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "interpolated"
+   ]
+  },
+  "gaussian_s3__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 3.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 648761388,
+   "kernel_size": 31,
+   "kernel_sha256": "f17207dcaaa7c3dab4d46737fa6d395a65a9c72b56d44a88b6f9e2b9da4be870",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "seen"
+   ]
+  },
+  "gaussian_s3.5__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 3.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 859676951,
+   "kernel_size": 31,
+   "kernel_sha256": "263ebfa567833933af96ed97fdd5fcac03d0025417133e98732a48a3d2de83b4",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "extrapolated"
+   ]
+  },
+  "gaussian_s4__g0.01": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 2076638986,
+   "kernel_size": 31,
+   "kernel_sha256": "96bcd8b14cfa24cf6d6e98c10552d7f602dac8554b91961930ba8b3ae3d1cbb4",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "blur_strength",
+    "extrapolated"
+   ]
+  },
+  "motion_L9_a0__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 9.0,
+    "angle": 0.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 68525047,
+   "kernel_size": 31,
+   "kernel_sha256": "36c1d3f7448176a76f2d502078a89318884fcf736085d22852ef2f04efe7dc07",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L9_a45__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 9.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 17870459,
+   "kernel_size": 31,
+   "kernel_sha256": "6865ddf0a22bdbdcdd0b35593df58704d3cb2cd7b4e8b55ebdfdc92aaf6c0ed1",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L15_a0__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 0.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1929013660,
+   "kernel_size": 31,
+   "kernel_sha256": "a7273cf2a2e86ffcfc77a00d37590d784849ded93e1805c92f1b8529f73cb3e7",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L15_a45__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 655044698,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen",
+    "noise"
+   ]
+  },
+  "motion_L21_a0__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 21.0,
+    "angle": 0.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 548112222,
+   "kernel_size": 31,
+   "kernel_sha256": "b3e4530e4c9319c350418f64aa764ddeb3e11d79ee4e99462bf28a8aaa8ab08b",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L21_a45__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 21.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1756540806,
+   "kernel_size": 31,
+   "kernel_sha256": "4a6d28b080bd3a0dd6f2c3954d1d92fd8d1738a98b2cba0bcb8ea247a51d914e",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "defocus_r2__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1313122983,
+   "kernel_size": 31,
+   "kernel_sha256": "de5c1634bc4254546d32e3047d64992e59339ae68d09d8a2f828b8324d7a65b2",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "defocus_r4__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1083587401,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen",
+    "noise"
+   ]
+  },
+  "defocus_r6__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 6.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 17333822,
+   "kernel_size": 31,
+   "kernel_sha256": "9721360489b19e7530004cd5d3c3b199b3f8e2302110fe5e5b171d7e16778913",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "seen"
+   ]
+  },
+  "motion_L12_a22.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 12.0,
+    "angle": 22.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1391213940,
+   "kernel_size": 31,
+   "kernel_sha256": "6acd1fbad85478f20196c5d55e7bfcb804c80406db797e8e863632396a88887f",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "motion_L12_a112.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 12.0,
+    "angle": 112.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1359687564,
+   "kernel_size": 31,
+   "kernel_sha256": "612a24851a478b010170c8caca09209fb53fab90364f6853116927721fec6d51",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "motion_L18_a22.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 18.0,
+    "angle": 22.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 360848015,
+   "kernel_size": 31,
+   "kernel_sha256": "4db0fc60df88e44e0020a53f2b90762e7c39d02cb51697cabf8a1268ef0bc38a",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "motion_L18_a112.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 18.0,
+    "angle": 112.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1268369593,
+   "kernel_size": 31,
+   "kernel_sha256": "883d0d8a392ef2688c60bfb2dacb50ec399e7c2a56f767f88557025ef3187e2d",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "defocus_r3__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 3.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 1666407870,
+   "kernel_size": 31,
+   "kernel_sha256": "b54c46fdbc628dde25cbb2cd9fe800d375525163c4c7c9c9158a80bf01225c45",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "defocus_r5__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 5.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 511496872,
+   "kernel_size": 31,
+   "kernel_sha256": "f3b34f3f5f9fa271b256cb1979c8820986157f5b6e4e53770df91473868fefbb",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "interpolated"
+   ]
+  },
+  "motion_L27_a0__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 27.0,
+    "angle": 0.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 97591535,
+   "kernel_size": 31,
+   "kernel_sha256": "9bcbb9d95037ed85bf24499066549a10455ac932f2f968e841ac20b22915db28",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "extrapolated"
+   ]
+  },
+  "motion_L27_a22.5__g0.01": {
+   "psf": {
+    "type": "motion",
+    "length": 27.0,
+    "angle": 22.5
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 577432073,
+   "kernel_size": 31,
+   "kernel_sha256": "667f63d1dc690a51b7d2b03d992a204ff73dd721d170094321db63d70f115307",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "extrapolated"
+   ]
+  },
+  "defocus_r8__g0.01": {
+   "psf": {
+    "type": "defocus",
+    "radius": 8.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.01
+   },
+   "noise_seed": 246939527,
+   "kernel_size": 31,
+   "kernel_sha256": "bf63bc47e3f65a1bd937b57219be207ea868ff8a6f9db8434d4e7e788ec8b620",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "extrapolated"
+   ]
+  },
+  "gaussian_s2__g0": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.0
+   },
+   "noise_seed": 1165384264,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.005": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.005
+   },
+   "noise_seed": 1038897509,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.02": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.02
+   },
+   "noise_seed": 1201816340,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.03": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.03
+   },
+   "noise_seed": 447051780,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.05": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.05
+   },
+   "noise_seed": 532077915,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__g0.08": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.08
+   },
+   "noise_seed": 368862244,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "gaussian_s2__p2000": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 2000.0
+   },
+   "noise_seed": 2145723728,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "gaussian_s2__p500": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 500.0
+   },
+   "noise_seed": 1295486215,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "gaussian_s2__p100": {
+   "psf": {
+    "type": "gaussian",
+    "sigma": 2.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 100.0
+   },
+   "noise_seed": 1620087793,
+   "kernel_size": 31,
+   "kernel_sha256": "b4a46a915847a952354d1b821155fdc8809767955ec51c79bf78fd5d96c10184",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "motion_L15_a45__g0": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.0
+   },
+   "noise_seed": 732022539,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.005": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.005
+   },
+   "noise_seed": 1070983448,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.02": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.02
+   },
+   "noise_seed": 99480768,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.03": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.03
+   },
+   "noise_seed": 539954645,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.05": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.05
+   },
+   "noise_seed": 1663659213,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__g0.08": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.08
+   },
+   "noise_seed": 1221225484,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "motion_L15_a45__p2000": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 2000.0
+   },
+   "noise_seed": 1631603092,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "motion_L15_a45__p500": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 500.0
+   },
+   "noise_seed": 1741020323,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "motion_L15_a45__p100": {
+   "psf": {
+    "type": "motion",
+    "length": 15.0,
+    "angle": 45.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 100.0
+   },
+   "noise_seed": 1426159576,
+   "kernel_size": 31,
+   "kernel_sha256": "23c6a9809f8355f7ec3bdfa3a3fbac79881a8a29b67763dcfdfc92305c1fb897",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "defocus_r4__g0": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.0
+   },
+   "noise_seed": 1197722461,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.005": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.005
+   },
+   "noise_seed": 1161030680,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.02": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.02
+   },
+   "noise_seed": 1927993599,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.03": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.03
+   },
+   "noise_seed": 507305128,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.05": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.05
+   },
+   "noise_seed": 1168442872,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__g0.08": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "gaussian",
+    "sigma": 0.08
+   },
+   "noise_seed": 195589705,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "noise"
+   ]
+  },
+  "defocus_r4__p2000": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 2000.0
+   },
+   "noise_seed": 1438912856,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "defocus_r4__p500": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 500.0
+   },
+   "noise_seed": 2029510653,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "defocus_r4__p100": {
+   "psf": {
+    "type": "defocus",
+    "radius": 4.0
+   },
+   "noise": {
+    "type": "poisson",
+    "peak": 100.0
+   },
+   "noise_seed": 998539918,
+   "kernel_size": 31,
+   "kernel_sha256": "e19f90dc39fdc2b807f75d8d59b64dea9c859e197d902a1e594b44f71af355de",
+   "boundary": "valid convolution of a padded sharp crop",
+   "tags": [
+    "poisson"
+   ]
+  },
+  "_image_ids": [
+   "100007",
+   "100099",
+   "101027",
+   "102062",
+   "103029",
+   "104010",
+   "105027",
+   "106047",
+   "107045",
+   "108004",
+   "108069",
+   "112056",
+   "117025",
+   "118031",
+   "120003",
+   "123057",
+   "130014",
+   "134049",
+   "140006",
+   "14085",
+   "141012",
+   "145059",
+   "146074",
+   "147080",
+   "15062",
+   "157032",
+   "159002",
+   "160006",
+   "160067",
+   "161045",
+   "163096",
+   "168084",
+   "175083",
+   "179084",
+   "183066",
+   "187058",
+   "188025",
+   "189013",
+   "189096",
+   "196040",
+   "196088",
+   "20069",
+   "2018",
+   "206062",
+   "207038",
+   "208078",
+   "217013",
+   "220003",
+   "223060",
+   "226022",
+   "226043",
+   "228076",
+   "230098",
+   "232076",
+   "238025",
+   "246009",
+   "247012",
+   "250047",
+   "253016",
+   "257098",
+   "259060",
+   "268048",
+   "277053",
+   "28083",
+   "285022",
+   "289011",
+   "29030",
+   "296058",
+   "306051",
+   "3063",
+   "317043",
+   "326085",
+   "334025",
+   "335094",
+   "346016",
+   "35028",
+   "36046",
+   "368037",
+   "376086",
+   "384089",
+   "388006",
+   "388067",
+   "41006",
+   "41085",
+   "43033",
+   "45000",
+   "48025",
+   "5096",
+   "6046",
+   "64061",
+   "69000",
+   "69022",
+   "70090",
+   "71099",
+   "78098",
+   "80085",
+   "8068",
+   "81090",
+   "87015",
+   "94095"
+  ]
+ }
+}

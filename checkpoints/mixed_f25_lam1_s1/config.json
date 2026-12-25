@@ -1,0 +1,189 @@
+{
+ "name": "mixed_f25_lam1_s1",
+ "run": {
+  "seed": 1,
+  "regime": "mixed",
+  "fraction": 0.25,
+  "lam_sup": 1.0,
+  "lam_phys": 1.0,
+  "phys_target": "noisy",
+  "mismatch": null,
+  "semi": false,
+  "static_pairs": 0,
+  "steps": null
+ },
+ "train": {
+  "steps": 5000,
+  "batch_size": 16,
+  "patch_size": 128,
+  "lr": 0.0005,
+  "lr_min": 1e-06,
+  "warmup": 200,
+  "grad_clip": 1.0,
+  "amp": true,
+  "val_every": 500,
+  "noise_sigma": [
+   0.0,
+   0.03
+  ]
+ },
+ "model": {
+  "widths": [
+   48,
+   96,
+   192
+  ],
+  "residual": true,
+  "shuffle": 2
+ },
+ "psf_pool": [
+  {
+   "type": "gaussian",
+   "sigma": 1.0
+  },
+  {
+   "type": "gaussian",
+   "sigma": 2.0
+  },
+  {
+   "type": "gaussian",
+   "sigma": 3.0
+  },
+  {
+   "type": "motion",
+   "length": 9.0,
+   "angle": 0.0
+  },
+  {
+   "type": "motion",
+   "length": 9.0,
+   "angle": 45.0
+  },
+  {
+   "type": "motion",
+   "length": 9.0,
+   "angle": 90.0
+  },
+  {
+   "type": "motion",
+   "length": 9.0,
+   "angle": 135.0
+  },
+  {
+   "type": "motion",
+   "length": 15.0,
+   "angle": 0.0
+  },
+  {
+   "type": "motion",
+   "length": 15.0,
+   "angle": 45.0
+  },
+  {
+   "type": "motion",
+   "length": 15.0,
+   "angle": 90.0
+  },
+  {
+   "type": "motion",
+   "length": 15.0,
+   "angle": 135.0
+  },
+  {
+   "type": "motion",
+   "length": 21.0,
+   "angle": 0.0
+  },
+  {
+   "type": "motion",
+   "length": 21.0,
+   "angle": 45.0
+  },
+  {
+   "type": "motion",
+   "length": 21.0,
+   "angle": 90.0
+  },
+  {
+   "type": "motion",
+   "length": 21.0,
+   "angle": 135.0
+  },
+  {
+   "type": "defocus",
+   "radius": 2.0
+  },
+  {
+   "type": "defocus",
+   "radius": 4.0
+  },
+  {
+   "type": "defocus",
+   "radius": 6.0
+  }
+ ],
+ "labelled_ids": [
+  "86000",
+  "300091",
+  "181079",
+  "182053",
+  "253055",
+  "385039",
+  "55073",
+  "66075",
+  "65074",
+  "45077",
+  "155060",
+  "147062",
+  "97017",
+  "134052",
+  "161062",
+  "301007",
+  "189011",
+  "56028",
+  "35010",
+  "24004",
+  "176035",
+  "76002",
+  "78019",
+  "43083",
+  "118020",
+  "8049",
+  "12074",
+  "304034",
+  "41004",
+  "145053",
+  "38082",
+  "105019",
+  "181091",
+  "236037",
+  "299086",
+  "368016",
+  "15004",
+  "167062",
+  "170054",
+  "317080",
+  "361010",
+  "16077",
+  "310007",
+  "68077",
+  "108005",
+  "309004",
+  "86068",
+  "48055",
+  "159008",
+  "130034",
+  "46076",
+  "216081",
+  "26031",
+  "227046",
+  "24063",
+  "187003",
+  "302003",
+  "164074",
+  "101085",
+  "159029",
+  "175032",
+  "143090"
+ ]
+}

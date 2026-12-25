@@ -1,0 +1,159 @@
+2026-12-25 14:52:38 === stage main: 3 runs
+2026-12-25 14:54:12 [done] mixed_f100_lam0_s0: val PSNR 25.706 dB, 94s, 54.4 it/s, 319 MB
+2026-12-25 14:56:06 [done] mixed_f100_lam0_s1: val PSNR 25.694 dB, 95s, 53.9 it/s, 321 MB
+2026-12-25 14:57:59 [done] mixed_f100_lam0_s2: val PSNR 25.711 dB, 95s, 53.9 it/s, 321 MB
+2026-12-25 14:58:16 === stage main finished in 5.6 min
+2026-12-25 14:58:16 === stage sweep: 19 runs
+2026-12-25 15:00:02 [done] mixed_f100_lam0.03_s0: val PSNR 25.739 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 15:02:05 [done] mixed_f100_lam0.1_s0: val PSNR 25.727 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 15:04:07 [done] mixed_f100_lam0.3_s0: val PSNR 25.661 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:06:10 [done] mixed_f100_lam1_s0: val PSNR 25.675 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 15:08:13 [done] mixed_f100_lam3_s0: val PSNR 25.564 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:10:16 [done] mixed_f100_lam10_s0: val PSNR 25.341 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 15:12:19 [done] mixed_f100_lam0.03_s1: val PSNR 25.702 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 15:14:22 [done] mixed_f100_lam0.1_s1: val PSNR 25.649 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:16:25 [done] mixed_f100_lam0.3_s1: val PSNR 25.692 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:18:28 [done] mixed_f100_lam1_s1: val PSNR 25.673 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:20:31 [done] mixed_f100_lam3_s1: val PSNR 25.585 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:22:33 [done] mixed_f100_lam10_s1: val PSNR 25.435 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:24:36 [done] mixed_f100_lam0.03_s2: val PSNR 25.794 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:26:39 [done] mixed_f100_lam0.1_s2: val PSNR 25.717 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:28:42 [done] mixed_f100_lam0.3_s2: val PSNR 25.815 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:30:45 [done] mixed_f100_lam1_s2: val PSNR 25.671 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:32:48 [done] mixed_f100_lam3_s2: val PSNR 25.592 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 15:34:50 [done] mixed_f100_lam10_s2: val PSNR 25.340 dB, 105s, 48.7 it/s, 321 MB
+2026-12-25 15:36:52 [done] mixed_f100_physonly_s0: val PSNR 24.824 dB, 105s, 48.7 it/s, 321 MB
+2026-12-25 15:37:10 === stage sweep finished in 38.9 min
+2026-12-25 15:37:10 selected lambda_2 = 0.03
+2026-12-25 15:37:37 === stage blur_types: 12 runs
+2026-12-25 15:39:12 [done] gaussian_f100_lam0_s0: val PSNR 26.908 dB, 94s, 54.4 it/s, 319 MB
+2026-12-25 15:41:16 [done] gaussian_f100_lam0.03_s0: val PSNR 26.899 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 15:43:08 [done] motion_f100_lam0_s0: val PSNR 25.346 dB, 95s, 54.1 it/s, 321 MB
+2026-12-25 15:45:10 [done] motion_f100_lam0.03_s0: val PSNR 25.252 dB, 105s, 48.8 it/s, 321 MB
+2026-12-25 15:47:03 [done] gaussian_f100_lam0_s1: val PSNR 26.848 dB, 94s, 54.1 it/s, 321 MB
+2026-12-25 15:49:05 [done] gaussian_f100_lam0.03_s1: val PSNR 26.838 dB, 105s, 48.7 it/s, 321 MB
+2026-12-25 15:50:57 [done] motion_f100_lam0_s1: val PSNR 25.272 dB, 95s, 54.1 it/s, 321 MB
+2026-12-25 15:53:00 [done] motion_f100_lam0.03_s1: val PSNR 25.296 dB, 105s, 48.7 it/s, 321 MB
+2026-12-25 15:54:52 [done] gaussian_f100_lam0_s2: val PSNR 26.890 dB, 94s, 54.1 it/s, 321 MB
+2026-12-25 15:56:55 [done] gaussian_f100_lam0.03_s2: val PSNR 26.916 dB, 105s, 48.7 it/s, 321 MB
+2026-12-25 15:58:47 [done] motion_f100_lam0_s2: val PSNR 25.280 dB, 95s, 54.1 it/s, 321 MB
+2026-12-25 16:00:50 [done] motion_f100_lam0.03_s2: val PSNR 25.116 dB, 105s, 48.7 it/s, 321 MB
+2026-12-25 16:01:07 === stage blur_types finished in 23.5 min
+2026-12-25 16:01:07 === stage data_efficiency: 18 runs
+2026-12-25 16:02:43 [done] mixed_f10_lam0_s0: val PSNR 25.754 dB, 95s, 53.9 it/s, 288 MB
+2026-12-25 16:04:46 [done] mixed_f10_lam0.03_s0: val PSNR 25.730 dB, 105s, 48.5 it/s, 288 MB
+2026-12-25 16:06:39 [done] mixed_f25_lam0_s0: val PSNR 25.634 dB, 95s, 53.8 it/s, 292 MB
+2026-12-25 16:08:42 [done] mixed_f25_lam0.03_s0: val PSNR 25.568 dB, 105s, 48.5 it/s, 292 MB
+2026-12-25 16:10:34 [done] mixed_f50_lam0_s0: val PSNR 25.693 dB, 95s, 53.8 it/s, 301 MB
+2026-12-25 16:12:38 [done] mixed_f50_lam0.03_s0: val PSNR 25.611 dB, 105s, 48.6 it/s, 301 MB
+2026-12-25 16:14:30 [done] mixed_f10_lam0_s1: val PSNR 25.716 dB, 95s, 53.9 it/s, 288 MB
+2026-12-25 16:16:33 [done] mixed_f10_lam0.03_s1: val PSNR 25.672 dB, 105s, 48.6 it/s, 288 MB
+2026-12-25 16:18:26 [done] mixed_f25_lam0_s1: val PSNR 25.659 dB, 95s, 53.9 it/s, 292 MB
+2026-12-25 16:20:28 [done] mixed_f25_lam0.03_s1: val PSNR 25.601 dB, 105s, 48.6 it/s, 292 MB
+2026-12-25 16:22:21 [done] mixed_f50_lam0_s1: val PSNR 25.572 dB, 95s, 53.9 it/s, 301 MB
+2026-12-25 16:24:24 [done] mixed_f50_lam0.03_s1: val PSNR 25.628 dB, 105s, 48.6 it/s, 301 MB
+2026-12-25 16:26:17 [done] mixed_f10_lam0_s2: val PSNR 25.825 dB, 95s, 53.9 it/s, 288 MB
+2026-12-25 16:28:20 [done] mixed_f10_lam0.03_s2: val PSNR 25.770 dB, 105s, 48.5 it/s, 288 MB
+2026-12-25 16:30:12 [done] mixed_f25_lam0_s2: val PSNR 25.830 dB, 95s, 53.8 it/s, 292 MB
+2026-12-25 16:32:15 [done] mixed_f25_lam0.03_s2: val PSNR 25.808 dB, 105s, 48.5 it/s, 292 MB
+2026-12-25 16:34:08 [done] mixed_f50_lam0_s2: val PSNR 25.788 dB, 95s, 53.9 it/s, 301 MB
+2026-12-25 16:36:10 [done] mixed_f50_lam0.03_s2: val PSNR 25.757 dB, 105s, 48.6 it/s, 301 MB
+2026-12-25 16:36:27 === stage data_efficiency finished in 35.3 min
+2026-12-25 16:36:27 === stage mismatch: 18 runs
+2026-12-25 16:38:13 [done] mixed_f100_lam1_scale0.5_s0: val PSNR 25.450 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 16:40:16 [done] mixed_f100_lam0.03_scale0.5_s0: val PSNR 25.755 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 16:42:19 [done] mixed_f100_lam1_scale0.75_s0: val PSNR 25.642 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 16:44:22 [done] mixed_f100_lam1_scale1.5_s0: val PSNR 25.532 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 16:46:25 [done] mixed_f100_lam1_scale2_s0: val PSNR 25.401 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 16:48:27 [done] mixed_f100_lam0.03_scale2_s0: val PSNR 25.711 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 16:50:30 [done] mixed_f100_lam1_gaussfam_s0: val PSNR 25.665 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 16:52:33 [done] mixed_f100_lam1_delta_s0: val PSNR 25.014 dB, 105s, 48.7 it/s, 321 MB
+2026-12-25 16:54:36 [done] mixed_f100_lam0.03_delta_s0: val PSNR 25.758 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 16:56:38 [done] mixed_f100_lam1_scale0.5_s1: val PSNR 25.400 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 16:58:41 [done] mixed_f100_lam0.03_scale0.5_s1: val PSNR 25.716 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 17:00:44 [done] mixed_f100_lam1_scale0.75_s1: val PSNR 25.598 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 17:02:46 [done] mixed_f100_lam1_scale1.5_s1: val PSNR 25.534 dB, 105s, 48.6 it/s, 321 MB
+2026-12-25 17:04:49 [done] mixed_f100_lam1_scale2_s1: val PSNR 25.339 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:06:51 [done] mixed_f100_lam0.03_scale2_s1: val PSNR 25.681 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:08:54 [done] mixed_f100_lam1_gaussfam_s1: val PSNR 25.645 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:10:57 [done] mixed_f100_lam1_delta_s1: val PSNR 24.958 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:13:00 [done] mixed_f100_lam0.03_delta_s1: val PSNR 25.674 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:13:17 === stage mismatch finished in 36.8 min
+2026-12-25 17:13:17 === stage ablation_semi: 6 runs
+2026-12-25 17:15:39 [done] mixed_f10_lam0.1_semi_s0: val PSNR 25.499 dB, 141s, 36.0 it/s, 323 MB
+2026-12-25 17:18:18 [done] mixed_f10_lam1_semi_s0: val PSNR 25.528 dB, 142s, 35.8 it/s, 323 MB
+2026-12-25 17:20:58 [done] mixed_f10_lam0.1_semi_s1: val PSNR 25.457 dB, 141s, 36.0 it/s, 323 MB
+2026-12-25 17:23:40 [done] mixed_f10_lam1_semi_s1: val PSNR 25.492 dB, 145s, 35.0 it/s, 323 MB
+2026-12-25 17:26:20 [done] mixed_f10_lam0.1_semi_s2: val PSNR 25.414 dB, 141s, 35.9 it/s, 323 MB
+2026-12-25 17:29:02 [done] mixed_f10_lam1_semi_s2: val PSNR 25.465 dB, 144s, 35.2 it/s, 323 MB
+2026-12-25 17:29:20 === stage ablation_semi finished in 16.0 min
+2026-12-25 17:29:20 === stage ablation_clean: 4 runs
+2026-12-25 17:31:05 [done] mixed_f100_lam1_clean_s0: val PSNR 25.643 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:33:08 [done] mixed_f100_lam10_clean_s0: val PSNR 25.391 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:35:11 [done] mixed_f100_lam1_clean_s1: val PSNR 25.708 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:37:14 [done] mixed_f100_lam10_clean_s1: val PSNR 25.452 dB, 105s, 48.5 it/s, 321 MB
+2026-12-25 17:37:31 === stage ablation_clean finished in 8.2 min
+2026-12-25 17:37:31 === stage ablation_static: 6 runs
+2026-12-25 17:38:58 [done] mixed_f10_lam0_static_s0: val PSNR 22.422 dB, 87s, 59.2 it/s, 324 MB
+2026-12-25 17:40:52 [done] mixed_f10_lam0.03_static_s0: val PSNR 22.532 dB, 97s, 52.8 it/s, 324 MB
+2026-12-25 17:42:37 [done] mixed_f10_lam0_static_s1: val PSNR 22.781 dB, 87s, 59.2 it/s, 324 MB
+2026-12-25 17:44:31 [done] mixed_f10_lam0.03_static_s1: val PSNR 22.752 dB, 97s, 52.9 it/s, 324 MB
+2026-12-25 17:46:15 [done] mixed_f10_lam0_static_s2: val PSNR 22.724 dB, 87s, 59.2 it/s, 324 MB
+2026-12-25 17:48:09 [done] mixed_f10_lam0.03_static_s2: val PSNR 22.723 dB, 97s, 52.8 it/s, 324 MB
+2026-12-25 17:48:26 === stage ablation_static finished in 10.9 min
+2026-12-25 17:48:26 === stage ablation_long: 2 runs
+2026-12-25 17:54:44 [done] mixed_f100_lam0_long_s0: val PSNR 26.623 dB, 377s, 54.2 it/s, 321 MB
+2026-12-25 18:01:54 [done] mixed_f100_lam0.03_long_s0: val PSNR 26.655 dB, 417s, 49.0 it/s, 321 MB
+2026-12-25 18:02:04 === stage ablation_long finished in 13.6 min
+2026-12-25 18:18:32 === final evaluation finished in 16.5 min
+2026-12-25 18:18:56 === stage strong_weight: 15 runs
+2026-12-25 18:20:42 [done] gaussian_f100_lam1_s0: val PSNR 26.817 dB, 105s, 48.7 it/s, 319 MB
+2026-12-25 18:22:39 [done] motion_f100_lam1_s0: val PSNR 25.139 dB, 106s, 48.3 it/s, 321 MB
+2026-12-25 18:24:36 [done] gaussian_f100_lam1_s1: val PSNR 26.800 dB, 106s, 48.2 it/s, 321 MB
+2026-12-25 18:26:34 [done] motion_f100_lam1_s1: val PSNR 25.179 dB, 106s, 48.2 it/s, 321 MB
+2026-12-25 18:28:33 [done] gaussian_f100_lam1_s2: val PSNR 26.810 dB, 108s, 47.1 it/s, 321 MB
+2026-12-25 18:30:28 [done] motion_f100_lam1_s2: val PSNR 25.099 dB, 104s, 49.1 it/s, 321 MB
+2026-12-25 18:32:23 [done] mixed_f10_lam1_s0: val PSNR 25.726 dB, 104s, 49.0 it/s, 288 MB
+2026-12-25 18:34:18 [done] mixed_f25_lam1_s0: val PSNR 25.546 dB, 104s, 49.0 it/s, 292 MB
+2026-12-25 18:36:13 [done] mixed_f50_lam1_s0: val PSNR 25.578 dB, 104s, 49.1 it/s, 301 MB
+2026-12-25 18:38:08 [done] mixed_f10_lam1_s1: val PSNR 25.709 dB, 104s, 49.1 it/s, 288 MB
+2026-12-25 18:40:03 [done] mixed_f25_lam1_s1: val PSNR 25.624 dB, 104s, 49.0 it/s, 292 MB
+2026-12-25 18:41:58 [done] mixed_f50_lam1_s1: val PSNR 25.664 dB, 104s, 49.0 it/s, 301 MB
+2026-12-25 18:43:53 [done] mixed_f10_lam1_s2: val PSNR 25.703 dB, 104s, 48.9 it/s, 288 MB
+2026-12-25 18:45:48 [done] mixed_f25_lam1_s2: val PSNR 25.798 dB, 104s, 49.0 it/s, 292 MB
+2026-12-25 18:47:43 [done] mixed_f50_lam1_s2: val PSNR 25.677 dB, 104s, 49.1 it/s, 301 MB
+2026-12-25 18:47:53 === stage strong_weight finished in 28.9 min
+2026-12-25 18:49:25 === final evaluation finished in 1.5 min
+2026-12-25 18:50:28 === stage followup_scarce: 15 runs
+2026-12-25 18:52:04 [done] mixed_f10_lam1_static_s0: val PSNR 22.851 dB, 96s, 53.3 it/s, 325 MB
+2026-12-25 18:53:51 [done] mixed_f10_lam1_static_s1: val PSNR 22.692 dB, 96s, 53.4 it/s, 324 MB
+2026-12-25 18:55:38 [done] mixed_f10_lam1_static_s2: val PSNR 22.808 dB, 96s, 53.3 it/s, 324 MB
+2026-12-25 18:59:06 [done] mixed_f10_lam0_semi_s0: val PSNR 25.416 dB, 191s, 26.6 it/s, 323 MB
+2026-12-25 19:02:33 [done] mixed_f10_lam0_semi_s1: val PSNR 25.427 dB, 189s, 26.9 it/s, 323 MB
+2026-12-25 19:05:59 [done] mixed_f10_lam0_semi_s2: val PSNR 25.367 dB, 187s, 27.1 it/s, 323 MB
+2026-12-25 19:09:17 [done] mixed_f10_lam0_semistatic_s0: val PSNR 22.976 dB, 179s, 28.4 it/s, 365 MB
+2026-12-25 19:11:51 [done] mixed_f10_lam0.1_semistatic_s0: val PSNR 23.418 dB, 136s, 37.3 it/s, 365 MB
+2026-12-25 19:14:23 [done] mixed_f10_lam1_semistatic_s0: val PSNR 24.280 dB, 133s, 38.2 it/s, 365 MB
+2026-12-25 19:17:43 [done] mixed_f10_lam0_semistatic_s1: val PSNR 23.324 dB, 182s, 28.0 it/s, 365 MB
+2026-12-25 19:20:11 [done] mixed_f10_lam0.1_semistatic_s1: val PSNR 23.446 dB, 130s, 38.9 it/s, 365 MB
+2026-12-25 19:22:44 [done] mixed_f10_lam1_semistatic_s1: val PSNR 24.118 dB, 134s, 37.7 it/s, 365 MB
+2026-12-25 19:26:02 [done] mixed_f10_lam0_semistatic_s2: val PSNR 23.297 dB, 179s, 28.3 it/s, 365 MB
+2026-12-25 19:28:35 [done] mixed_f10_lam0.1_semistatic_s2: val PSNR 23.503 dB, 135s, 37.7 it/s, 365 MB
+2026-12-25 19:31:07 [done] mixed_f10_lam1_semistatic_s2: val PSNR 24.292 dB, 133s, 38.1 it/s, 365 MB
+2026-12-25 19:31:24 === stage followup_scarce finished in 40.9 min
+2026-12-25 19:31:24 === stage followup_long: 13 runs
+2026-12-25 19:38:22 [done] mixed_f100_lam1_long_s0: val PSNR 26.656 dB, 417s, 48.9 it/s, 319 MB
+2026-12-25 19:44:56 [done] mixed_f10_lam0_long_s0: val PSNR 26.651 dB, 377s, 54.3 it/s, 287 MB
+2026-12-25 19:52:11 [done] mixed_f10_lam1_long_s0: val PSNR 26.619 dB, 417s, 48.9 it/s, 287 MB
+2026-12-25 19:58:46 [done] mixed_f100_lam0_long_s1: val PSNR 26.644 dB, 377s, 54.3 it/s, 319 MB
+2026-12-25 20:06:03 [done] mixed_f100_lam1_long_s1: val PSNR 26.685 dB, 420s, 48.7 it/s, 319 MB
+2026-12-25 20:12:38 [done] mixed_f10_lam0_long_s1: val PSNR 26.622 dB, 377s, 54.3 it/s, 287 MB
+2026-12-25 20:19:54 [done] mixed_f10_lam1_long_s1: val PSNR 26.596 dB, 418s, 48.9 it/s, 287 MB
+2026-12-25 20:27:09 [done] mixed_f100_lam0.03_long_s1: val PSNR 26.674 dB, 417s, 48.9 it/s, 319 MB
+2026-12-25 20:33:44 [done] mixed_f100_lam0_long_s2: val PSNR 26.606 dB, 377s, 54.3 it/s, 319 MB
+2026-12-25 20:40:59 [done] mixed_f100_lam1_long_s2: val PSNR 26.633 dB, 418s, 48.9 it/s, 319 MB
+2026-12-25 20:47:33 [done] mixed_f10_lam0_long_s2: val PSNR 26.616 dB, 377s, 54.3 it/s, 287 MB
+2026-12-25 20:54:49 [done] mixed_f10_lam1_long_s2: val PSNR 26.661 dB, 418s, 48.9 it/s, 287 MB
+2026-12-25 21:02:04 [done] mixed_f100_lam0.03_long_s2: val PSNR 26.637 dB, 418s, 48.8 it/s, 319 MB
+2026-12-25 21:02:22 === stage followup_long finished in 91.0 min
+2026-12-25 21:07:14 === final evaluation finished in 4.9 min
